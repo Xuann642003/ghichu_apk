@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">apk_ghichu</string>
+    <string name="title_activity_note">NoteActivity</string>
+    <string name="title_activity_calendar">CalendarActivity</string>
+    <string name="title_activity_reminder">ReminderActivity</string>
+    <string name="title_activity_settings">SettingsActivity</string>
+</resources>

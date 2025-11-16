@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@drawable/dialog_bg_white"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <!-- Thanh trên cùng -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/imgClose"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_close_black"
+            android:contentDescription="Đóng"
+            android:tint="#888888" />
+
+        <TextView
+            android:text="Ghi chú mới"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginStart="12dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <!-- Ngày và nút chọn ngày -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:id="@+id/txtDateTime"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="10 tháng 11 7:59"
+            android:textColor="#888888"
+            android:textSize="14sp" />
+
+        <ImageView
+            android:id="@+id/btnPickDate"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_arrow_drop_down"
+            android:tint="#888888" />
+    </LinearLayout>
+
+    <!-- Ô nhập tiêu đề -->
+    <EditText
+        android:id="@+id/edtTitle"
+        android:hint="Tiêu đề"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="@android:color/transparent"
+        android:textColor="#333333"
+        android:textColorHint="#BBBBBB"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Ô nhập nội dung -->
+    <EditText
+        android:id="@+id/edtContent"
+        android:hint="Bắt đầu soạn"
+        android:textSize="16sp"
+        android:background="@android:color/transparent"
+        android:minHeight="100dp"
+        android:gravity="top"
+        android:textColor="#444444"
+        android:textColorHint="#BBBBBB"
+        android:layout_marginTop="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Ô nhập số tiền -->
+    <EditText
+        android:id="@+id/edtAmount"
+        android:hint="Nhập số tiền..."
+        android:inputType="number"
+        android:textSize="16sp"
+        android:background="@android:color/transparent"
+        android:textColor="#444444"
+        android:textColorHint="#BBBBBB"
+        android:layout_marginTop="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Nút lưu và xóa -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageButton
+            android:id="@+id/btnDelete"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="Xóa ghi chú"
+            android:src="@drawable/ic_close_white"
+            android:tint="#E57373" />
+
+        <ImageButton
+            android:id="@+id/btnSave"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="Lưu"
+            android:src="@drawable/ic_check_white"
+            android:tint="#4CAF50" />
+    </LinearLayout>
+
+</LinearLayout>
