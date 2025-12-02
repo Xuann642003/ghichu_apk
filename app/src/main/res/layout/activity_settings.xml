@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="24dp"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tvTitleExample"
+        android:text="Tiêu đề ví dụ"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnChangeTitleColor"
+        android:text="Chọn màu tiêu đề"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <View
+        android:layout_height="16dp"
+        android:layout_width="match_parent"/>
+
+    <Button
+        android:id="@+id/btnChangeBackgroundColor"
+        android:text="Chọn màu nền"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <View
+        android:layout_height="16dp"
+        android:layout_width="match_parent"/>
+
+    <Button
+        android:id="@+id/btnChangeFabColor"
+        android:text="Chọn màu nút +"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
